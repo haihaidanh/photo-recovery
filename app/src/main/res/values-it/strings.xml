@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Recupera facilmente le tue foto perse.</string>
+    <string name="onboarding_title_1">Recupera foto eliminate</string>
+    <string name="onboarding_desc_1">Scansiona e ripristina facilmente le immagini eliminate accidentalmente con una qualità originale nitida e senza perdite.</string>
+    <string name="onboarding_title_2">Ripristina video persi</string>
+    <string name="onboarding_desc_2">Recupera rapidamente i video senza perdita di qualità.</string>
+    <string name="onboarding_title_3">Recupero file approfondito</string>
+    <string name="onboarding_desc_3">Scansiona e ripristina tutti i documenti, PDF, fogli di calcolo e archivi compressi eliminati senza alcuna perdita di dati.</string>
+    <string name="next">Avanti</string>
+    <string name="permission_request_title">Accesso alla memoria richiesto</string>
+    <string name="permission_request_desc">Per scansionare i settori non allocati e ricostruire foto,\nvideo e contenuti multimediali persi, questa utility richiede\nl\'accesso diretto in lettura alla memoria del dispositivo.</string>
+    <string name="request_btn">Concedi autorizzazione di archiviazione</string>
+    <string name="device_space">SPAZIO DISPOSITIVO</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Foto</string>
+    <string name="videos">Video</string>
+    <string name="others">Altri</string>
+    <string name="files">File</string>
+    <string name="videos_scan">Scansione video</string>
+    <string name="videos_recovery">Recupero video</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Documenti</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Scansione file</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">SELEZIONA LINGUA</string>
+    <string name="save">Salva</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Stati Uniti</string>
+    <string name="vietnam">Vietnam</string>
+    <string name="france">Francia</string>
+    <string name="germany">Germania</string>
+    <string name="spain">Spagna</string>
+    <string name="italy">Italia</string>
+    <string name="portugal">Portogallo</string>
+    <string name="russia">Russia</string>
+    <string name="japan">Giappone</string>
+    <string name="south_korea">Corea del Sud</string>
+    <string name="china">Cina</string>
+    <string name="india">India</string>
+    <string name="thailand">Thailandia</string>
+    <string name="indonesia">Indonesia</string>
+    <string name="turkey">Turchia</string>
+    <string name="saudi_arabia">Arabia Saudita</string>
+    <string name="croatia">Croazia</string>
+
+    <!-- Language Names -->
+    <string name="english">Inglese</string>
+    <string name="vietnamese">Vietnamita</string>
+    <string name="french">Francese</string>
+    <string name="german">Tedesco</string>
+    <string name="spanish">Spagnolo</string>
+    <string name="italian">Italiano</string>
+    <string name="portuguese">Portoghese</string>
+    <string name="russian">Russo</string>
+    <string name="japanese">Giapponese</string>
+    <string name="korean">Coreano</string>
+    <string name="chinese">Cinese</string>
+    <string name="hindi">Hindi</string>
+    <string name="thai">Tailandese</string>
+    <string name="indonesian">Indonesiano</string>
+    <string name="turkish">Turco</string>
+    <string name="arabic">Arabo</string>
+    <string name="croatian">Croato</string>
+    <string name="settings">Impostazioni</string>
+    <string name="setting_title">Impostazioni</string>
+    <string name="general">Generale</string>
+    <string name="document">Documento</string>
+    <string name="term_of_service">Termini di servizio</string>
+    <string name="policy">Informativa sulla privacy</string>
+    <string name="rate">Valuta app</string>
+    <string name="share_app">Condividi app</string>
+    <string name="scan">Scansione</string>
+    <string name="scan_now">Scansiona ora</string>
+    <string name="scanning">Scansione in corso</string>
+    <string name="result_scan_title">Risultato</string>
+    <string name="photos_recovery">Recupero foto</string>
+    <string name="jpg_png"><![CDATA[Recupera JPG, PNG,\nRAW, HEIC e miniature\neliminate.]]></string>
+    <string name="photos_scan">Scansione foto</string>
+</resources>

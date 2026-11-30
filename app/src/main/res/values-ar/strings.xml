@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">استعد صورك المفقودة بكل سهولة.</string>
+    <string name="onboarding_title_1">استعادة الصور المحذوفة</string>
+    <string name="onboarding_desc_1">امسح واستعد الصور المحذوفة عن طريق الخطأ بسهولة بجودة أصلية فائقة الوضوح وبدون فقدان الجودة.</string>
+    <string name="onboarding_title_2">استعادة مقاطع الفيديو المفقودة</string>
+    <string name="onboarding_desc_2">استعد مقاطع الفيديو بسرعة دون فقدان الجودة.</string>
+    <string name="onboarding_title_3">استعادة عميقة للملفات</string>
+    <string name="onboarding_desc_3">امسح واستعد جميع المستندات وملفات PDF وجداول البيانات والأرشيفات المضغوطة المحذوفة دون أي فقدان للبيانات.</string>
+    <string name="next">التالي</string>
+    <string name="permission_request_title">مطلوب إذن الوصول إلى مساحة التخزين</string>
+    <string name="permission_request_desc">لمسح القطاعات غير المخصصة وإعادة بناء الصور ومقاطع الفيديو\nوالوسائط المفقودة، تتطلب هذه الأداة الوصول المباشر\nللقراءة إلى ذاكرة جهازك.</string>
+    <string name="request_btn">منح إذن التخزين</string>
+    <string name="device_space">مساحة الجهاز</string>
+    <string name="device_space_value">%1$s جيجابايت/%2$s جيجابايت</string>
+    <string name="item_space_value">%1$s جيجابايت</string>
+    <string name="photos">الصور</string>
+    <string name="videos">الفيديوهات</string>
+    <string name="others">أخرى</string>
+    <string name="files">الملفات</string>
+    <string name="videos_scan">فحص الفيديوهات</string>
+    <string name="videos_recovery">استعادة الفيديو</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">المستندات</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">فحص الملفات</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">اختر اللغة</string>
+    <string name="save">حفظ</string>
+
+    <!-- Country Names -->
+    <string name="united_states">الولايات المتحدة</string>
+    <string name="vietnam">فيتنام</string>
+    <string name="france">فرنسا</string>
+    <string name="germany">ألمانيا</string>
+    <string name="spain">إسبانيا</string>
+    <string name="italy">إيطاليا</string>
+    <string name="portugal">البرتغال</string>
+    <string name="russia">روسيا</string>
+    <string name="japan">اليابان</string>
+    <string name="south_korea">كوريا الجنوبية</string>
+    <string name="china">الصين</string>
+    <string name="india">الهند</string>
+    <string name="thailand">تايلاند</string>
+    <string name="indonesia">إندونيسيا</string>
+    <string name="turkey">تركيا</string>
+    <string name="saudi_arabia">المملكة العربية السعودية</string>
+    <string name="croatia">كرواتيا</string>
+
+    <!-- Language Names -->
+    <string name="english">الإنجليزية</string>
+    <string name="vietnamese">الفيتنامية</string>
+    <string name="french">الفرنسية</string>
+    <string name="german">الألمانية</string>
+    <string name="spanish">الإسبانية</string>
+    <string name="italian">الإيطالية</string>
+    <string name="portuguese">البرتغالية</string>
+    <string name="russian">الروسية</string>
+    <string name="japanese">اليابانية</string>
+    <string name="korean">الكورية</string>
+    <string name="chinese">الصينية</string>
+    <string name="hindi">الهندية</string>
+    <string name="thai">التايلاندية</string>
+    <string name="indonesian">الإندونيسية</string>
+    <string name="turkish">التركية</string>
+    <string name="arabic">العربية</string>
+    <string name="croatian">الكرواتية</string>
+    <string name="settings">الإعدادات</string>
+    <string name="setting_title">الإعدادات</string>
+    <string name="general">عام</string>
+    <string name="document">المستندات</string>
+    <string name="term_of_service">شروط الخدمة</string>
+    <string name="policy">سياسة الخصوصية</string>
+    <string name="rate">تقييم التطبيق</string>
+    <string name="share_app">مشاركة التطبيق</string>
+    <string name="scan">فحص</string>
+    <string name="scan_now">افحص الآن</string>
+    <string name="scanning">جارٍ الفحص</string>
+    <string name="result_scan_title">النتيجة</string>
+    <string name="photos_recovery">استعادة الصور</string>
+    <string name="jpg_png"><![CDATA[استعد ملفات JPG و PNG و RAW\nو HEIC والصور المصغرة\nالمحذوفة.]]></string>
+    <string name="photos_scan">فحص الصور</string>
+</resources>

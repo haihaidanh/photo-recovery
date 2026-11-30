@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Recupera tus fotos perdidas con facilidad.</string>
+    <string name="onboarding_title_1">Recuperar fotos eliminadas</string>
+    <string name="onboarding_desc_1">Escanea y restaura fácilmente imágenes eliminadas accidentalmente en calidad original nítida y sin pérdidas.</string>
+    <string name="onboarding_title_2">Restaurar videos perdidos</string>
+    <string name="onboarding_desc_2">Recupera rápidamente videos sin pérdida de calidad.</string>
+    <string name="onboarding_title_3">Recuperación profunda de archivos</string>
+    <string name="onboarding_desc_3">Escanea y restaura todos los documentos, PDF, hojas de cálculo y archivos comprimidos eliminados sin pérdida de datos.</string>
+    <string name="next">Siguiente</string>
+    <string name="permission_request_title">Acceso al almacenamiento requerido</string>
+    <string name="permission_request_desc">Para escanear sectores no asignados y reconstruir fotos,\nvideos y medios perdidos, esta utilidad requiere acceso\nde lectura directo a la memoria de tu dispositivo.</string>
+    <string name="request_btn">Conceder permiso de almacenamiento</string>
+    <string name="device_space">ESPACIO DEL DISPOSITIVO</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Fotos</string>
+    <string name="videos">Videos</string>
+    <string name="others">Otros</string>
+    <string name="files">Archivos</string>
+    <string name="videos_scan">Escanear videos</string>
+    <string name="videos_recovery">Recuperación de video</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Documentos</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Escanear archivos</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">SELECCIONAR IDIOMA</string>
+    <string name="save">Guardar</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Estados Unidos</string>
+    <string name="vietnam">Vietnam</string>
+    <string name="france">Francia</string>
+    <string name="germany">Alemania</string>
+    <string name="spain">España</string>
+    <string name="italy">Italia</string>
+    <string name="portugal">Portugal</string>
+    <string name="russia">Rusia</string>
+    <string name="japan">Japón</string>
+    <string name="south_korea">Corea del Sur</string>
+    <string name="china">China</string>
+    <string name="india">India</string>
+    <string name="thailand">Tailandia</string>
+    <string name="indonesia">Indonesia</string>
+    <string name="turkey">Turquía</string>
+    <string name="saudi_arabia">Arabia Saudita</string>
+    <string name="croatia">Croacia</string>
+
+    <!-- Language Names -->
+    <string name="english">Inglés</string>
+    <string name="vietnamese">Vietnamita</string>
+    <string name="french">Francés</string>
+    <string name="german">Alemán</string>
+    <string name="spanish">Español</string>
+    <string name="italian">Italiano</string>
+    <string name="portuguese">Portugués</string>
+    <string name="russian">Ruso</string>
+    <string name="japanese">Japonés</string>
+    <string name="korean">Coreano</string>
+    <string name="chinese">Chino</string>
+    <string name="hindi">Hindi</string>
+    <string name="thai">Tailandés</string>
+    <string name="indonesian">Indonesio</string>
+    <string name="turkish">Turco</string>
+    <string name="arabic">Árabe</string>
+    <string name="croatian">Croata</string>
+    <string name="settings">Ajustes</string>
+    <string name="setting_title">Ajustes</string>
+    <string name="general">General</string>
+    <string name="document">Documento</string>
+    <string name="term_of_service">Términos de servicio</string>
+    <string name="policy">Política de privacidad</string>
+    <string name="rate">Calificar aplicación</string>
+    <string name="share_app">Compartir aplicación</string>
+    <string name="scan">Escanear</string>
+    <string name="scan_now">Escanear ahora</string>
+    <string name="scanning">Escaneando</string>
+    <string name="result_scan_title">Resultado</string>
+    <string name="photos_recovery">Recuperación de fotos</string>
+    <string name="jpg_png"><![CDATA[Recupera JPG, PNG,\nRAW, HEIC y miniaturas\neliminadas.]]></string>
+    <string name="photos_scan">Escanear fotos</string>
+</resources>

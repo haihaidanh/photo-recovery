@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Recover your lost photos with ease.</string>
+    <string name="onboarding_title_1">Recover Deleted Photos</string>
+    <string name="onboarding_desc_1">Easily scan and restore accidentally deleted images in crystal-clear, lossless original quality.</string>
+    <string name="onboarding_title_2">Restore Lost Videos</string>
+    <string name="onboarding_desc_2">Quickly recover videos without quality loss.</string>
+    <string name="onboarding_title_3">Deep File Recovery</string>
+    <string name="onboarding_desc_3">Scan and restore all deleted documents, PDFs, spreadsheets, and compressed archives with zero data loss.</string>
+    <string name="next">Next</string>
+    <string name="permission_request_title">Storage Access Required</string>
+    <string name="permission_request_desc">To scan unallocated sectors and reconstruct lost\nphotos, videos, and media, this utility requires\ndirect read access to your device memory.</string>
+    <string name="request_btn">Grant Storage Permission</string>
+    <string name="device_space">DEVICE SPACE</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Photos</string>
+    <string name="videos">Videos</string>
+    <string name="others">Others</string>
+    <string name="files">Files</string>
+    <string name="videos_scan">Scans Video</string>
+    <string name="videos_recovery">Video Recovery</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Documents</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Scan Files</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">SELECT LANGUAGES</string>
+    <string name="save">Save</string>
+
+    <!-- Country Names -->
+    <string name="united_states">United States</string>
+    <string name="vietnam">Vietnam</string>
+    <string name="france">France</string>
+    <string name="germany">Germany</string>
+    <string name="spain">Spain</string>
+    <string name="italy">Italy</string>
+    <string name="portugal">Portugal</string>
+    <string name="russia">Russia</string>
+    <string name="japan">Japan</string>
+    <string name="south_korea">South Korea</string>
+    <string name="china">China</string>
+    <string name="india">India</string>
+    <string name="thailand">Thailand</string>
+    <string name="indonesia">Indonesia</string>
+    <string name="turkey">Turkey</string>
+    <string name="saudi_arabia">Saudi Arabia</string>
+    <string name="croatia">Croatia</string>
+
+    <!-- Language Names -->
+    <string name="english">English</string>
+    <string name="vietnamese">Vietnamese</string>
+    <string name="french">French</string>
+    <string name="german">German</string>
+    <string name="spanish">Spanish</string>
+    <string name="italian">Italian</string>
+    <string name="portuguese">Portuguese</string>
+    <string name="russian">Russian</string>
+    <string name="japanese">Japanese</string>
+    <string name="korean">Korean</string>
+    <string name="chinese">Chinese</string>
+    <string name="hindi">Hindi</string>
+    <string name="thai">Thai</string>
+    <string name="indonesian">Indonesian</string>
+    <string name="turkish">Turkish</string>
+    <string name="arabic">Arabic</string>
+    <string name="croatian">Croatian</string>
+    <string name="settings">Setting</string>
+    <string name="setting_title">Setting</string>
+    <string name="general">General</string>
+    <string name="document">Document</string>
+    <string name="term_of_service">Term of Service</string>
+    <string name="policy">Privacy Policy</string>
+    <string name="rate">Rate App</string>
+    <string name="share_app">Share App</string>
+    <string name="scan">Scan</string>
+    <string name="scan_now">Scan Now</string>
+    <string name="scanning">Scanning</string>
+    <string name="result_scan_title">Result</string>
+    <string name="photos_recovery">Photo Recovery</string>
+    <string name="jpg_png"><![CDATA[Salvage JPG, PNG,\nRAW, HEIC & deleted\nthumbnails.]]></string>
+    <string name="photos_scan">Scan Photos</string>
+    <string name="request_permision_content">Cần cấp quyền truy cập bộ nhớ để quét</string>
+</resources>

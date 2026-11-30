@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">失われた写真を簡単に復元できます。</string>
+    <string name="onboarding_title_1">削除した写真を復元</string>
+    <string name="onboarding_desc_1">誤って削除した画像を、画質を損なうことなく鮮明な元の品質で簡単にスキャンして復元します。</string>
+    <string name="onboarding_title_2">失われた動画を復元</string>
+    <string name="onboarding_desc_2">品質を落とさずに動画をすばやく復元します。</string>
+    <string name="onboarding_title_3">ファイルの完全復元</string>
+    <string name="onboarding_desc_3">削除されたすべてのドキュメント、PDF、スプレッドシート、圧縮アーカイブをデータ損失なしでスキャンして復元します。</string>
+    <string name="next">次へ</string>
+    <string name="permission_request_title">ストレージへのアクセス権が必要です</string>
+    <string name="permission_request_desc">未割り当てセクターをスキャンして失われた写真、動画、\nメディアを再構築するには、このユーティリティが端末の\nストレージへの直接読み取りアクセス権を必要とします。</string>
+    <string name="request_btn">ストレージの権限を許可</string>
+    <string name="device_space">端末の空き容量</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">写真</string>
+    <string name="videos">動画</string>
+    <string name="others">その他</string>
+    <string name="files">ファイル</string>
+    <string name="videos_scan">動画をスキャン</string>
+    <string name="videos_recovery">動画の復元</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">ドキュメント</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">ファイルをスキャン</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">言語を選択</string>
+    <string name="save">保存</string>
+
+    <!-- Country Names -->
+    <string name="united_states">アメリカ</string>
+    <string name="vietnam">ベトナム</string>
+    <string name="france">フランス</string>
+    <string name="germany">ドイツ</string>
+    <string name="spain">スペイン</string>
+    <string name="italy">イタリア</string>
+    <string name="portugal">ポルトガル</string>
+    <string name="russia">ロシア</string>
+    <string name="japan">日本</string>
+    <string name="south_korea">韓国</string>
+    <string name="china">中国</string>
+    <string name="india">インド</string>
+    <string name="thailand">タイ</string>
+    <string name="indonesia">インドネシア</string>
+    <string name="turkey">トルコ</string>
+    <string name="saudi_arabia">サウジアラビア</string>
+    <string name="croatia">クロアチア</string>
+
+    <!-- Language Names -->
+    <string name="english">英語</string>
+    <string name="vietnamese">ベトナム語</string>
+    <string name="french">フランス語</string>
+    <string name="german">ドイツ語</string>
+    <string name="spanish">スペイン語</string>
+    <string name="italian">イタリア語</string>
+    <string name="portuguese">ポルトガル語</string>
+    <string name="russian">ロシア語</string>
+    <string name="japanese">日本語</string>
+    <string name="korean">韓国語</string>
+    <string name="chinese">中国語</string>
+    <string name="hindi">ヒンディー語</string>
+    <string name="thai">タイ語</string>
+    <string name="indonesian">インドネシア語</string>
+    <string name="turkish">トルコ語</string>
+    <string name="arabic">アラビア語</string>
+    <string name="croatian">クロアチア語</string>
+    <string name="settings">設定</string>
+    <string name="setting_title">設定</string>
+    <string name="general">一般</string>
+    <string name="document">ドキュメント</string>
+    <string name="term_of_service">利用規約</string>
+    <string name="policy">プライバシーポリシー</string>
+    <string name="rate">アプリを評価</string>
+    <string name="share_app">アプリを共有</string>
+    <string name="scan">スキャン</string>
+    <string name="scan_now">今すぐスキャン</string>
+    <string name="scanning">スキャン中</string>
+    <string name="result_scan_title">結果</string>
+    <string name="photos_recovery">写真の復元</string>
+    <string name="jpg_png"><![CDATA[JPG、PNG、RAW、HEIC\nおよび削除されたサムネイルを\n復元します。]]></string>
+    <string name="photos_scan">写真をスキャン</string>
+</resources>

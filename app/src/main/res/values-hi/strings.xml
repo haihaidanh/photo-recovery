@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">अपनी खोई हुई तस्वीरें आसानी से पुनर्प्राप्त करें।</string>
+    <string name="onboarding_title_1">हटाए गए फ़ोटो पुनर्प्राप्त करें</string>
+    <string name="onboarding_desc_1">गलती से हटाए गए चित्रों को बिना किसी गुणवत्ता हानि के बिल्कुल स्पष्ट मूल गुणवत्ता में आसानी से स्कैन और पुनर्स्थापित करें।</string>
+    <string name="onboarding_title_2">खोए हुए वीडियो पुनर्स्थापित करें</string>
+    <string name="onboarding_desc_2">गुणवत्ता खोए बिना वीडियो तुरंत पुनर्प्राप्त करें।</string>
+    <string name="onboarding_title_3">गहन फ़ाइल पुनर्प्राप्ति</string>
+    <string name="onboarding_desc_3">शून्य डेटा हानि के साथ सभी हटाए गए दस्तावेज़ों, पीडीएफ, स्प्रेडशीट और संपीड़ित अभिलेखागार को स्कैन और पुनर्स्थापित करें।</string>
+    <string name="next">आगे</string>
+    <string name="permission_request_title">स्टोरेज एक्सेस आवश्यक है</string>
+    <string name="permission_request_desc">अनावंटित क्षेत्रों को स्कैन करने और खोए हुए फ़ोटो,\nवीडियो और मीडिया को फिर से बनाने के लिए, इस उपयोगिता को\nआपके डिवाइस मेमोरी तक सीधे पढ़ने की पहुंच की आवश्यकता है।</string>
+    <string name="request_btn">स्टोरेज अनुमति दें</string>
+    <string name="device_space">डिवाइस स्थान</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">फ़ोटो</string>
+    <string name="videos">वीडियो</string>
+    <string name="others">अन्य</string>
+    <string name="files">फ़ाइलें</string>
+    <string name="videos_scan">वीडियो स्कैन करें</string>
+    <string name="videos_recovery">वीडियो पुनर्प्राप्ति</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">दस्तावेज़</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">फ़ाइलें स्कैन करें</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">भाषा चुनें</string>
+    <string name="save">सहेजें</string>
+
+    <!-- Country Names -->
+    <string name="united_states">संयुक्त राज्य अमेरिका</string>
+    <string name="vietnam">वियतनाम</string>
+    <string name="france">फ़्रांस</string>
+    <string name="germany">जर्मनी</string>
+    <string name="spain">स्पेन</string>
+    <string name="italy">इटली</string>
+    <string name="portugal">पुर्तगाल</string>
+    <string name="russia">रूस</string>
+    <string name="japan">जापान</string>
+    <string name="south_korea">दक्षिण कोरिया</string>
+    <string name="china">चीन</string>
+    <string name="india">भारत</string>
+    <string name="thailand">थाईलैंड</string>
+    <string name="indonesia">इंडोनेशिया</string>
+    <string name="turkey">तुर्की</string>
+    <string name="saudi_arabia">सऊदी अरब</string>
+    <string name="croatia">क्रोएशिया</string>
+
+    <!-- Language Names -->
+    <string name="english">अंग्रेज़ी</string>
+    <string name="vietnamese">वियतनामी</string>
+    <string name="french">फ़्रेंच</string>
+    <string name="german">जर्मन</string>
+    <string name="spanish">स्पैनिश</string>
+    <string name="italian">इतालवी</string>
+    <string name="portuguese">पुर्तगाली</string>
+    <string name="russian">रूसी</string>
+    <string name="japanese">जापानी</string>
+    <string name="korean">कोरियाई</string>
+    <string name="chinese">चीनी</string>
+    <string name="hindi">हिन्दी</string>
+    <string name="thai">थाई</string>
+    <string name="indonesian">इंडोनेशियाई</string>
+    <string name="turkish">तुर्की</string>
+    <string name="arabic">अरबी</string>
+    <string name="croatian">क्रोएशियाई</string>
+    <string name="settings">सेटिंग</string>
+    <string name="setting_title">सेटिंग</string>
+    <string name="general">सामान्य</string>
+    <string name="document">दस्तावेज़</string>
+    <string name="term_of_service">सेवा की शर्तें</string>
+    <string name="policy">गोपनीयता नीति</string>
+    <string name="rate">ऐप को रेट करें</string>
+    <string name="share_app">ऐप साझा करें</string>
+    <string name="scan">स्कैन</string>
+    <string name="scan_now">अभी स्कैन करें</string>
+    <string name="scanning">स्कैन हो रहा है</string>
+    <string name="result_scan_title">परिणाम</string>
+    <string name="photos_recovery">फ़ोटो पुनर्प्राप्ति</string>
+    <string name="jpg_png"><![CDATA[JPG, PNG, RAW, HEIC और\nहटाए गए थंबनेल पुनर्प्राप्त\nकरें।]]></string>
+    <string name="photos_scan">फ़ोटो स्कैन करें</string>
+</resources>

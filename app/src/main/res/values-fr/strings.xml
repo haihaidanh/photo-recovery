@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Récupérez facilement vos photos perdues.</string>
+    <string name="onboarding_title_1">Récupérer des photos supprimées</string>
+    <string name="onboarding_desc_1">Analysez et restaurez facilement les images supprimées accidentellement en qualité d\'origine sans perte.</string>
+    <string name="onboarding_title_2">Restaurer des vidéos perdues</string>
+    <string name="onboarding_desc_2">Récupérez rapidement des vidéos sans perte de qualité.</string>
+    <string name="onboarding_title_3">Récupération approfondie de fichiers</string>
+    <string name="onboarding_desc_3">Analysez et restaurez tous les documents, PDF, feuilles de calcul et archives compressées supprimés sans perte de données.</string>
+    <string name="next">Suivant</string>
+    <string name="permission_request_title">Accès au stockage requis</string>
+    <string name="permission_request_desc">Pour analyser les secteurs non alloués et reconstruire les\nphotos, vidéos et médias perdus, cet utilitaire nécessite\nun accès direct en lecture à la mémoire de votre appareil.</string>
+    <string name="request_btn">Autoriser l\'accès au stockage</string>
+    <string name="device_space">ESPACE DE L\'APPAREIL</string>
+    <string name="device_space_value">%1$s Go/%2$s Go</string>
+    <string name="item_space_value">%1$s Go</string>
+    <string name="photos">Photos</string>
+    <string name="videos">Vidéos</string>
+    <string name="others">Autres</string>
+    <string name="files">Fichiers</string>
+    <string name="videos_scan">Analyser les vidéos</string>
+    <string name="videos_recovery">Récupération vidéo</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Documents</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Analyser les fichiers</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">SÉLECTIONNER LA LANGUE</string>
+    <string name="save">Enregistrer</string>
+
+    <!-- Country Names -->
+    <string name="united_states">États-Unis</string>
+    <string name="vietnam">Vietnam</string>
+    <string name="france">France</string>
+    <string name="germany">Allemagne</string>
+    <string name="spain">Espagne</string>
+    <string name="italy">Italie</string>
+    <string name="portugal">Portugal</string>
+    <string name="russia">Russie</string>
+    <string name="japan">Japon</string>
+    <string name="south_korea">Corée du Sud</string>
+    <string name="china">Chine</string>
+    <string name="india">Inde</string>
+    <string name="thailand">Thaïlande</string>
+    <string name="indonesia">Indonésie</string>
+    <string name="turkey">Turquie</string>
+    <string name="saudi_arabia">Arabie Saoudite</string>
+    <string name="croatia">Croatie</string>
+
+    <!-- Language Names -->
+    <string name="english">Anglais</string>
+    <string name="vietnamese">Vietnamien</string>
+    <string name="french">Français</string>
+    <string name="german">Allemand</string>
+    <string name="spanish">Espagnol</string>
+    <string name="italian">Italien</string>
+    <string name="portuguese">Portugais</string>
+    <string name="russian">Russe</string>
+    <string name="japanese">Japonais</string>
+    <string name="korean">Coréen</string>
+    <string name="chinese">Chinois</string>
+    <string name="hindi">Hindi</string>
+    <string name="thai">Thaï</string>
+    <string name="indonesian">Indonésien</string>
+    <string name="turkish">Turc</string>
+    <string name="arabic">Arabe</string>
+    <string name="croatian">Croate</string>
+    <string name="settings">Paramètres</string>
+    <string name="setting_title">Paramètres</string>
+    <string name="general">Général</string>
+    <string name="document">Document</string>
+    <string name="term_of_service">Conditions d\'utilisation</string>
+    <string name="policy">Politique de confidentialité</string>
+    <string name="rate">Évaluer l\'application</string>
+    <string name="share_app">Partager l\'application</string>
+    <string name="scan">Analyser</string>
+    <string name="scan_now">Analyser maintenant</string>
+    <string name="scanning">Analyse en cours</string>
+    <string name="result_scan_title">Résultat</string>
+    <string name="photos_recovery">Récupération de photos</string>
+    <string name="jpg_png"><![CDATA[Récupérez JPG, PNG,\nRAW, HEIC & miniatures\nsupprimées.]]></string>
+    <string name="photos_scan">Analyser les photos</string>
+</resources>

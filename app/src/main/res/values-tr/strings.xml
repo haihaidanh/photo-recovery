@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Kayıp fotoğraflarınızı kolayca kurtarın.</string>
+    <string name="onboarding_title_1">Silinen Fotoğrafları Kurtar</string>
+    <string name="onboarding_desc_1">Yanlışlıkla silinen resimleri net, kayıpsız orijinal kalitede kolayca tarayın ve geri yükleyin.</string>
+    <string name="onboarding_title_2">Kayıp Videoları Geri Yükle</string>
+    <string name="onboarding_desc_2">Videoları kalite kaybı olmadan hızla kurtarın.</string>
+    <string name="onboarding_title_3">Derin Dosya Kurtarma</string>
+    <string name="onboarding_desc_3">Silinen tüm belgeleri, PDF\'leri, e-tabloları ve sıkıştırılmış arşivleri sıfır veri kaybıyla tarayın ve geri yükleyin.</string>
+    <string name="next">İleri</string>
+    <string name="permission_request_title">Depolama Erişimi Gerekli</string>
+    <string name="permission_request_desc">Ayrılmamış sektörleri taramak ve kayıp fotoğrafları,\nvideoları ve medyayı yeniden oluşturmak için bu yardımcı programın\ncihaz belleğinize doğrudan okuma erişimi olması gerekir.</string>
+    <string name="request_btn">Depolama İzni Ver</string>
+    <string name="device_space">CİHAZ ALANI</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Fotoğraflar</string>
+    <string name="videos">Videolar</string>
+    <string name="others">Diğerleri</string>
+    <string name="files">Dosyalar</string>
+    <string name="videos_scan">Videoları Tara</string>
+    <string name="videos_recovery">Video Kurtarma</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Belgeler</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Dosyaları Tara</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">DİL SEÇİN</string>
+    <string name="save">Kaydet</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Amerika Birleşik Devletleri</string>
+    <string name="vietnam">Vietnam</string>
+    <string name="france">Fransa</string>
+    <string name="germany">Almanya</string>
+    <string name="spain">İspanya</string>
+    <string name="italy">İtalya</string>
+    <string name="portugal">Portekiz</string>
+    <string name="russia">Rusya</string>
+    <string name="japan">Japonya</string>
+    <string name="south_korea">Güney Kore</string>
+    <string name="china">Çin</string>
+    <string name="india">Hindistan</string>
+    <string name="thailand">Tayland</string>
+    <string name="indonesia">Endonezya</string>
+    <string name="turkey">Türkiye</string>
+    <string name="saudi_arabia">Suudi Arabistan</string>
+    <string name="croatia">Hırvatistan</string>
+
+    <!-- Language Names -->
+    <string name="english">İngilizce</string>
+    <string name="vietnamese">Vietnamca</string>
+    <string name="french">Fransızca</string>
+    <string name="german">Almanca</string>
+    <string name="spanish">İspanyolca</string>
+    <string name="italian">İtalyanca</string>
+    <string name="portuguese">Portekizce</string>
+    <string name="russian">Rusça</string>
+    <string name="japanese">Japonca</string>
+    <string name="korean">Korece</string>
+    <string name="chinese">Çince</string>
+    <string name="hindi">Hintçe</string>
+    <string name="thai">Tayca</string>
+    <string name="indonesian">Endonezce</string>
+    <string name="turkish">Türkçe</string>
+    <string name="arabic">Arapça</string>
+    <string name="croatian">Hırvatça</string>
+    <string name="settings">Ayarlar</string>
+    <string name="setting_title">Ayarlar</string>
+    <string name="general">Genel</string>
+    <string name="document">Belge</string>
+    <string name="term_of_service">Hizmet Şartları</string>
+    <string name="policy">Gizlilik Politikası</string>
+    <string name="rate">Uygulamayı Değerlendir</string>
+    <string name="share_app">Uygulamayı Paylaş</string>
+    <string name="scan">Tara</string>
+    <string name="scan_now">Şimdi Tara</string>
+    <string name="scanning">Taranıyor</string>
+    <string name="result_scan_title">Sonuç</string>
+    <string name="photos_recovery">Fotoğraf Kurtarma</string>
+    <string name="jpg_png"><![CDATA[JPG, PNG, RAW, HEIC &\nsilinen küçük resimleri\nkurtarın.]]></string>
+    <string name="photos_scan">Fotoğrafları Tara</string>
+</resources>

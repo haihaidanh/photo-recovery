@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Легко восстанавливайте потерянные фотографии.</string>
+    <string name="onboarding_title_1">Восстановление удаленных фото</string>
+    <string name="onboarding_desc_1">Легко сканируйте и восстанавливайте случайно удаленные изображения в оригинальном качестве без потерь.</string>
+    <string name="onboarding_title_2">Восстановление потерянных видео</string>
+    <string name="onboarding_desc_2">Быстро восстанавливайте видео без потери качества.</string>
+    <string name="onboarding_title_3">Глубокое восстановление файлов</string>
+    <string name="onboarding_desc_3">Сканируйте и восстанавливайте все удаленные документы, PDF, таблицы и сжатые архивы без потери данных.</string>
+    <string name="next">Далее</string>
+    <string name="permission_request_title">Требуется доступ к хранилищу</string>
+    <string name="permission_request_desc">Для сканирования нераспределенных секторов и восстановления\nпотерянных фото, видео и медиафайлов приложению требуется\nпрямой доступ на чтение памяти вашего устройства.</string>
+    <string name="request_btn">Предоставить доступ к хранилищу</string>
+    <string name="device_space">ПАМЯТЬ УСТРОЙСТВА</string>
+    <string name="device_space_value">%1$s ГБ/%2$s ГБ</string>
+    <string name="item_space_value">%1$s ГБ</string>
+    <string name="photos">Фотографии</string>
+    <string name="videos">Видео</string>
+    <string name="others">Другое</string>
+    <string name="files">Файлы</string>
+    <string name="videos_scan">Сканировать видео</string>
+    <string name="videos_recovery">Восстановление видео</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Документы</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Сканировать файлы</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">ВЫБЕРИТЕ ЯЗЫК</string>
+    <string name="save">Сохранить</string>
+
+    <!-- Country Names -->
+    <string name="united_states">США</string>
+    <string name="vietnam">Вьетнам</string>
+    <string name="france">Франция</string>
+    <string name="germany">Германия</string>
+    <string name="spain">Испания</string>
+    <string name="italy">Италия</string>
+    <string name="portugal">Португалия</string>
+    <string name="russia">Россия</string>
+    <string name="japan">Япония</string>
+    <string name="south_korea">Южная Корея</string>
+    <string name="china">Китай</string>
+    <string name="india">Индия</string>
+    <string name="thailand">Таиланд</string>
+    <string name="indonesia">Индонезия</string>
+    <string name="turkey">Турция</string>
+    <string name="saudi_arabia">Саудовская Аравия</string>
+    <string name="croatia">Хорватия</string>
+
+    <!-- Language Names -->
+    <string name="english">Английский</string>
+    <string name="vietnamese">Вьетнамский</string>
+    <string name="french">Французский</string>
+    <string name="german">Немецкий</string>
+    <string name="spanish">Испанский</string>
+    <string name="italian">Итальянский</string>
+    <string name="portuguese">Португальский</string>
+    <string name="russian">Русский</string>
+    <string name="japanese">Японский</string>
+    <string name="korean">Корейский</string>
+    <string name="chinese">Китайский</string>
+    <string name="hindi">Хинди</string>
+    <string name="thai">Тайский</string>
+    <string name="indonesian">Индонезийский</string>
+    <string name="turkish">Турецкий</string>
+    <string name="arabic">Арабский</string>
+    <string name="croatian">Хорватский</string>
+    <string name="settings">Настройки</string>
+    <string name="setting_title">Настройки</string>
+    <string name="general">Общие</string>
+    <string name="document">Документ</string>
+    <string name="term_of_service">Условия использования</string>
+    <string name="policy">Политика конфиденциальности</string>
+    <string name="rate">Оценить приложение</string>
+    <string name="share_app">Поделиться приложением</string>
+    <string name="scan">Сканировать</string>
+    <string name="scan_now">Сканировать сейчас</string>
+    <string name="scanning">Сканирование</string>
+    <string name="result_scan_title">Результат</string>
+    <string name="photos_recovery">Восстановление фото</string>
+    <string name="jpg_png"><![CDATA[Восстановление JPG, PNG,\nRAW, HEIC и удаленных\nэскизов.]]></string>
+    <string name="photos_scan">Сканировать фото</string>
+</resources>

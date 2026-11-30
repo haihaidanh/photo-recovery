@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">กู้คืนรูปภาพที่หายไปของคุณได้อย่างง่ายดาย</string>
+    <string name="onboarding_title_1">กู้คืนรูปภาพที่ถูกลบ</string>
+    <string name="onboarding_desc_1">สแกนและกู้คืนรูปภาพที่ถูกลบโดยไม่ตั้งใจได้อย่างง่ายดายด้วยคุณภาพต้นฉบับที่คมชัด ไม่สูญเสียคุณภาพ</string>
+    <string name="onboarding_title_2">กู้คืนวิดีโอที่สูญหาย</string>
+    <string name="onboarding_desc_2">กู้คืนวิดีโออย่างรวดเร็วโดยไม่สูญเสียคุณภาพ</string>
+    <string name="onboarding_title_3">กู้คืนไฟล์เชิงลึก</string>
+    <string name="onboarding_desc_3">สแกนและกู้คืนเอกสาร PDF สเปรดชีต และไฟล์บีบอัดที่ถูกลบทั้งหมดโดยข้อมูลไม่สูญหาย</string>
+    <string name="next">ถัดไป</string>
+    <string name="permission_request_title">จำเป็นต้องเข้าถึงพื้นที่จัดเก็บข้อมูล</string>
+    <string name="permission_request_desc">เพื่อสแกนเซกเตอร์ที่ยังไม่ได้จัดสรรและสร้างรูปภาพ\nวิดีโอ และสื่อที่สูญหายขึ้นใหม่ ยูทิลิตี้นี้ต้องการ\nสิทธิ์การอ่านหน่วยความจำอุปกรณ์ของคุณโดยตรง</string>
+    <string name="request_btn">ให้สิทธิ์การจัดเก็บข้อมูล</string>
+    <string name="device_space">พื้นที่อุปกรณ์</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">รูปภาพ</string>
+    <string name="videos">วิดีโอ</string>
+    <string name="others">อื่นๆ</string>
+    <string name="files">ไฟล์</string>
+    <string name="videos_scan">สแกนวิดีโอ</string>
+    <string name="videos_recovery">กู้คืนวิดีโอ</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">เอกสาร</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">สแกนไฟล์</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">เลือกภาษา</string>
+    <string name="save">บันทึก</string>
+
+    <!-- Country Names -->
+    <string name="united_states">สหรัฐอเมริกา</string>
+    <string name="vietnam">เวียดนาม</string>
+    <string name="france">ฝรั่งเศส</string>
+    <string name="germany">เยอรมนี</string>
+    <string name="spain">สเปน</string>
+    <string name="italy">อิตาลี</string>
+    <string name="portugal">โปรตุเกส</string>
+    <string name="russia">รัสเซีย</string>
+    <string name="japan">ญี่ปุ่น</string>
+    <string name="south_korea">เกาหลีใต้</string>
+    <string name="china">จีน</string>
+    <string name="india">อินเดีย</string>
+    <string name="thailand">ไทย</string>
+    <string name="indonesia">อินโดนีเซีย</string>
+    <string name="turkey">ตุรกี</string>
+    <string name="saudi_arabia">ซาอุดีอาระเบีย</string>
+    <string name="croatia">โครเอเชีย</string>
+
+    <!-- Language Names -->
+    <string name="english">อังกฤษ</string>
+    <string name="vietnamese">เวียดนาม</string>
+    <string name="french">ฝรั่งเศส</string>
+    <string name="german">เยอรมัน</string>
+    <string name="spanish">สเปน</string>
+    <string name="italian">อิตาลี</string>
+    <string name="portuguese">โปรตุเกส</string>
+    <string name="russian">รัสเซีย</string>
+    <string name="japanese">ญี่ปุ่น</string>
+    <string name="korean">เกาหลี</string>
+    <string name="chinese">จีน</string>
+    <string name="hindi">ฮินดี</string>
+    <string name="thai">ไทย</string>
+    <string name="indonesian">อินโดนีเซีย</string>
+    <string name="turkish">ตุรกี</string>
+    <string name="arabic">อาหรับ</string>
+    <string name="croatian">โครเอเชีย</string>
+    <string name="settings">การตั้งค่า</string>
+    <string name="setting_title">การตั้งค่า</string>
+    <string name="general">ทั่วไป</string>
+    <string name="document">เอกสาร</string>
+    <string name="term_of_service">ข้อกำหนดในการให้บริการ</string>
+    <string name="policy">นโยบายความเป็นส่วนตัว</string>
+    <string name="rate">ให้คะแนนแอป</string>
+    <string name="share_app">แชร์แอป</string>
+    <string name="scan">สแกน</string>
+    <string name="scan_now">สแกนทันที</string>
+    <string name="scanning">กำลังสแกน</string>
+    <string name="result_scan_title">ผลลัพธ์</string>
+    <string name="photos_recovery">กู้คืนรูปภาพ</string>
+    <string name="jpg_png"><![CDATA[กู้คืน JPG, PNG,\nRAW, HEIC & ภาพขนาดย่อ\nที่ถูกลบ]]></string>
+    <string name="photos_scan">สแกนรูปภาพ</string>
+</resources>

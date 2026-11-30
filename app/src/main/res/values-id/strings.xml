@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Pulihkan foto Anda yang hilang dengan mudah.</string>
+    <string name="onboarding_title_1">Pulihkan Foto yang Dihapus</string>
+    <string name="onboarding_desc_1">Pindai dan pulihkan gambar yang terhapus secara tidak sengaja dengan mudah dalam kualitas asli yang jernih tanpa penurunan kualitas.</string>
+    <string name="onboarding_title_2">Pulihkan Video yang Hilang</string>
+    <string name="onboarding_desc_2">Pulihkan video dengan cepat tanpa kehilangan kualitas.</string>
+    <string name="onboarding_title_3">Pemulihan Berkas Mendalam</string>
+    <string name="onboarding_desc_3">Pindai dan pulihkan semua dokumen, PDF, spreadsheet, dan arsip terkompresi yang dihapus tanpa kehilangan data.</string>
+    <string name="next">Berikutnya</string>
+    <string name="permission_request_title">Akses Penyimpanan Diperlukan</string>
+    <string name="permission_request_desc">Untuk memindai sektor yang tidak terisi dan merekonstruksi\nfoto, video, dan media yang hilang, utilitas ini memerlukan\nakses baca langsung ke memori perangkat Anda.</string>
+    <string name="request_btn">Berikan Izin Penyimpanan</string>
+    <string name="device_space">RUANG PERANGKAT</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Foto</string>
+    <string name="videos">Video</string>
+    <string name="others">Lainnya</string>
+    <string name="files">Berkas</string>
+    <string name="videos_scan">Pindai Video</string>
+    <string name="videos_recovery">Pemulihan Video</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Dokumen</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Pindai Berkas</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">PILIH BAHASA</string>
+    <string name="save">Simpan</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Amerika Serikat</string>
+    <string name="vietnam">Vietnam</string>
+    <string name="france">Prancis</string>
+    <string name="germany">Jerman</string>
+    <string name="spain">Spanyol</string>
+    <string name="italy">Italia</string>
+    <string name="portugal">Portugal</string>
+    <string name="russia">Rusia</string>
+    <string name="japan">Jepang</string>
+    <string name="south_korea">Korea Selatan</string>
+    <string name="china">Tiongkok</string>
+    <string name="india">India</string>
+    <string name="thailand">Thailand</string>
+    <string name="indonesia">Indonesia</string>
+    <string name="turkey">Turki</string>
+    <string name="saudi_arabia">Arab Saudi</string>
+    <string name="croatia">Kroasia</string>
+
+    <!-- Language Names -->
+    <string name="english">Bahasa Inggris</string>
+    <string name="vietnamese">Bahasa Vietnam</string>
+    <string name="french">Bahasa Prancis</string>
+    <string name="german">Bahasa Jerman</string>
+    <string name="spanish">Bahasa Spanyol</string>
+    <string name="italian">Bahasa Italia</string>
+    <string name="portuguese">Bahasa Portugis</string>
+    <string name="russian">Bahasa Rusia</string>
+    <string name="japanese">Bahasa Jepang</string>
+    <string name="korean">Bahasa Korea</string>
+    <string name="chinese">Bahasa Mandarin</string>
+    <string name="hindi">Bahasa Hindi</string>
+    <string name="thai">Bahasa Thailand</string>
+    <string name="indonesian">Bahasa Indonesia</string>
+    <string name="turkish">Bahasa Turki</string>
+    <string name="arabic">Bahasa Arab</string>
+    <string name="croatian">Bahasa Kroasia</string>
+    <string name="settings">Pengaturan</string>
+    <string name="setting_title">Pengaturan</string>
+    <string name="general">Umum</string>
+    <string name="document">Dokumen</string>
+    <string name="term_of_service">Ketentuan Layanan</string>
+    <string name="policy">Kebijakan Privasi</string>
+    <string name="rate">Beri Nilai Aplikasi</string>
+    <string name="share_app">Bagikan Aplikasi</string>
+    <string name="scan">Pindai</string>
+    <string name="scan_now">Pindai Sekarang</string>
+    <string name="scanning">Memindai</string>
+    <string name="result_scan_title">Hasil</string>
+    <string name="photos_recovery">Pemulihan Foto</string>
+    <string name="jpg_png"><![CDATA[Pulihkan JPG, PNG,\nRAW, HEIC & thumbnail\nyang dihapus.]]></string>
+    <string name="photos_scan">Pindai Foto</string>
+</resources>

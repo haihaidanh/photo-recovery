@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Lako oporavite svoje izgubljene fotografije.</string>
+    <string name="onboarding_title_1">Oporavak izbrisanih fotografija</string>
+    <string name="onboarding_desc_1">Jednostavno skenirajte i vratite slučajno izbrisane slike u kristalno čistoj, izvornoj kvaliteti bez gubitaka.</string>
+    <string name="onboarding_title_2">Vratite izgubljene videozapise</string>
+    <string name="onboarding_desc_2">Brzo oporavite videozapise bez gubitka kvalitete.</string>
+    <string name="onboarding_title_3">Dubinski oporavak datoteka</string>
+    <string name="onboarding_desc_3">Skenirajte i vratite sve izbrisane dokumente, PDF-ove, proračunske tablice i komprimirane arhive bez gubitka podataka.</string>
+    <string name="next">Dalje</string>
+    <string name="permission_request_title">Potreban je pristup pohrani</string>
+    <string name="permission_request_desc">Za skeniranje nedodijeljenih sektora i rekonstrukciju izgubljenih\nfotografija, videozapisa i medija, ovaj uslužni program zahtijeva\nizravan pristup čitanju memorije vašeg uređaja.</string>
+    <string name="request_btn">Dodijeli dopuštenje za pohranu</string>
+    <string name="device_space">PROSTOR UREĐAJA</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Fotografije</string>
+    <string name="videos">Videozapisi</string>
+    <string name="others">Ostalo</string>
+    <string name="files">Datoteke</string>
+    <string name="videos_scan">Skeniraj videozapise</string>
+    <string name="videos_recovery">Oporavak videozapisa</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Dokumenti</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Skeniraj datoteke</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">ODABERITE JEZIK</string>
+    <string name="save">Spremi</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Sjedinjene Američke Države</string>
+    <string name="vietnam">Vijetnam</string>
+    <string name="france">Francuska</string>
+    <string name="germany">Njemačka</string>
+    <string name="spain">Španjolska</string>
+    <string name="italy">Italija</string>
+    <string name="portugal">Portugal</string>
+    <string name="russia">Rusija</string>
+    <string name="japan">Japan</string>
+    <string name="south_korea">Južna Koreja</string>
+    <string name="china">Kina</string>
+    <string name="india">Indija</string>
+    <string name="thailand">Tajland</string>
+    <string name="indonesia">Indonezija</string>
+    <string name="turkey">Turska</string>
+    <string name="saudi_arabia">Saudijska Arabija</string>
+    <string name="croatia">Hrvatska</string>
+
+    <!-- Language Names -->
+    <string name="english">Engleski</string>
+    <string name="vietnamese">Vijetnamski</string>
+    <string name="french">Francuski</string>
+    <string name="german">Njemački</string>
+    <string name="spanish">Španjolski</string>
+    <string name="italian">Talijanski</string>
+    <string name="portuguese">Portugalski</string>
+    <string name="russian">Ruski</string>
+    <string name="japanese">Japanski</string>
+    <string name="korean">Korejski</string>
+    <string name="chinese">Kineski</string>
+    <string name="hindi">Hindski</string>
+    <string name="thai">Tajlandski</string>
+    <string name="indonesian">Indonezijski</string>
+    <string name="turkish">Turski</string>
+    <string name="arabic">Arapski</string>
+    <string name="croatian">Hrvatski</string>
+    <string name="settings">Postavke</string>
+    <string name="setting_title">Postavke</string>
+    <string name="general">Općenito</string>
+    <string name="document">Dokument</string>
+    <string name="term_of_service">Uvjeti pružanja usluge</string>
+    <string name="policy">Pravila privatnosti</string>
+    <string name="rate">Ocijeni aplikaciju</string>
+    <string name="share_app">Podijeli aplikaciju</string>
+    <string name="scan">Skeniraj</string>
+    <string name="scan_now">Skeniraj sada</string>
+    <string name="scanning">Skeniranje</string>
+    <string name="result_scan_title">Rezultat</string>
+    <string name="photos_recovery">Oporavak fotografija</string>
+    <string name="jpg_png"><![CDATA[Vratite JPG, PNG,\nRAW, HEIC i izbrisane\nsličice.]]></string>
+    <string name="photos_scan">Skeniraj fotografije</string>
+</resources>

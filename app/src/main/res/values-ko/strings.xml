@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">손실된 사진을 쉽게 복구하세요.</string>
+    <string name="onboarding_title_1">삭제된 사진 복구</string>
+    <string name="onboarding_desc_1">실수로 삭제된 이미지를 무손실 원본 화질 그대로 선명하게 스캔하고 복구하세요.</string>
+    <string name="onboarding_title_2">손실된 동영상 복원</string>
+    <string name="onboarding_desc_2">화질 손실 없이 동영상을 빠르게 복원하세요.</string>
+    <string name="onboarding_title_3">정밀 파일 복구</string>
+    <string name="onboarding_desc_3">삭제된 모든 문서, PDF, 스프레드시트, 압축 파일을 데이터 손실 없이 스캔하고 복구하세요.</string>
+    <string name="next">다음</string>
+    <string name="permission_request_title">저장공간 접근 권한 필요</string>
+    <string name="permission_request_desc">할당되지 않은 섹터를 스캔하고 손실된 사진, 동영상,\n미디어를 복구하려면 기기 저장공간에 대한 직접\n읽기 접근 권한이 필요합니다.</string>
+    <string name="request_btn">저장공간 권한 허용</string>
+    <string name="device_space">기기 저장공간</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">사진</string>
+    <string name="videos">동영상</string>
+    <string name="others">기타</string>
+    <string name="files">파일</string>
+    <string name="videos_scan">동영상 스캔</string>
+    <string name="videos_recovery">동영상 복구</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">문서</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">파일 스캔</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">언어 선택</string>
+    <string name="save">저장</string>
+
+    <!-- Country Names -->
+    <string name="united_states">미국</string>
+    <string name="vietnam">베트남</string>
+    <string name="france">프랑스</string>
+    <string name="germany">독일</string>
+    <string name="spain">스페인</string>
+    <string name="italy">이탈리아</string>
+    <string name="portugal">포르투갈</string>
+    <string name="russia">러시아</string>
+    <string name="japan">일본</string>
+    <string name="south_korea">대한민국</string>
+    <string name="china">중국</string>
+    <string name="india">인도</string>
+    <string name="thailand">태국</string>
+    <string name="indonesia">인도네시아</string>
+    <string name="turkey">튀르키예</string>
+    <string name="saudi_arabia">사우디아라비아</string>
+    <string name="croatia">크로아티아</string>
+
+    <!-- Language Names -->
+    <string name="english">영어</string>
+    <string name="vietnamese">베트남어</string>
+    <string name="french">프랑스어</string>
+    <string name="german">독일어</string>
+    <string name="spanish">스페인어</string>
+    <string name="italian">이탈리아어</string>
+    <string name="portuguese">포르투갈어</string>
+    <string name="russian">러시아어</string>
+    <string name="japanese">일본어</string>
+    <string name="korean">한국어</string>
+    <string name="chinese">중국어</string>
+    <string name="hindi">힌디어</string>
+    <string name="thai">태국어</string>
+    <string name="indonesian">인도네시아어</string>
+    <string name="turkish">튀르키예어</string>
+    <string name="arabic">아랍어</string>
+    <string name="croatian">크로아티아어</string>
+    <string name="settings">설정</string>
+    <string name="setting_title">설정</string>
+    <string name="general">일반</string>
+    <string name="document">문서</string>
+    <string name="term_of_service">서비스 이용약관</string>
+    <string name="policy">개인정보 처리방침</string>
+    <string name="rate">앱 평가하기</string>
+    <string name="share_app">앱 공유하기</string>
+    <string name="scan">스캔</string>
+    <string name="scan_now">지금 스캔</string>
+    <string name="scanning">스캔 중</string>
+    <string name="result_scan_title">결과</string>
+    <string name="photos_recovery">사진 복구</string>
+    <string name="jpg_png"><![CDATA[JPG, PNG, RAW, HEIC 및\n삭제된 미리보기 이미지를\n복구합니다.]]></string>
+    <string name="photos_scan">사진 스캔</string>
+</resources>

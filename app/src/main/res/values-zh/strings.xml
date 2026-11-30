@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">轻松找回丢失的照片。</string>
+    <string name="onboarding_title_1">恢复已删除的照片</string>
+    <string name="onboarding_desc_1">轻松扫描并以清晰、无损的原始画质恢复意外删除的图片。</string>
+    <string name="onboarding_title_2">恢复丢失的视频</string>
+    <string name="onboarding_desc_2">快速恢复视频，无质量损失。</string>
+    <string name="onboarding_title_3">深度文件恢复</string>
+    <string name="onboarding_desc_3">扫描并恢复所有已删除的文档、PDF、电子表格和压缩文件，零数据丢失。</string>
+    <string name="next">下一步</string>
+    <string name="permission_request_title">需要存储访问权限</string>
+    <string name="permission_request_desc">为了扫描未分配扇区并重建丢失的\n照片、视频和媒体文件，此工具需要\n直接读取您设备的存储空间。</string>
+    <string name="request_btn">授予存储权限</string>
+    <string name="device_space">设备空间</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">照片</string>
+    <string name="videos">视频</string>
+    <string name="others">其他</string>
+    <string name="files">文件</string>
+    <string name="videos_scan">扫描视频</string>
+    <string name="videos_recovery">视频恢复</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">文档</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">扫描文件</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">选择语言</string>
+    <string name="save">保存</string>
+
+    <!-- Country Names -->
+    <string name="united_states">美国</string>
+    <string name="vietnam">越南</string>
+    <string name="france">法国</string>
+    <string name="germany">德国</string>
+    <string name="spain">西班牙</string>
+    <string name="italy">意大利</string>
+    <string name="portugal">葡萄牙</string>
+    <string name="russia">俄罗斯</string>
+    <string name="japan">日本</string>
+    <string name="south_korea">韩国</string>
+    <string name="china">中国</string>
+    <string name="india">印度</string>
+    <string name="thailand">泰国</string>
+    <string name="indonesia">印度尼西亚</string>
+    <string name="turkey">土耳其</string>
+    <string name="saudi_arabia">沙特阿拉伯</string>
+    <string name="croatia">克罗地亚</string>
+
+    <!-- Language Names -->
+    <string name="english">英语</string>
+    <string name="vietnamese">越南语</string>
+    <string name="french">法语</string>
+    <string name="german">德语</string>
+    <string name="spanish">西班牙语</string>
+    <string name="italian">意大利语</string>
+    <string name="portuguese">葡萄牙语</string>
+    <string name="russian">俄语</string>
+    <string name="japanese">日语</string>
+    <string name="korean">韩语</string>
+    <string name="chinese">中文</string>
+    <string name="hindi">印地语</string>
+    <string name="thai">泰语</string>
+    <string name="indonesian">印度尼西亚语</string>
+    <string name="turkish">土耳其语</string>
+    <string name="arabic">阿拉伯语</string>
+    <string name="croatian">克罗地亚语</string>
+    <string name="settings">设置</string>
+    <string name="setting_title">设置</string>
+    <string name="general">通用</string>
+    <string name="document">文档</string>
+    <string name="term_of_service">服务条款</string>
+    <string name="policy">隐私政策</string>
+    <string name="rate">评价应用</string>
+    <string name="share_app">分享应用</string>
+    <string name="scan">扫描</string>
+    <string name="scan_now">立即扫描</string>
+    <string name="scanning">正在扫描</string>
+    <string name="result_scan_title">结果</string>
+    <string name="photos_recovery">照片恢复</string>
+    <string name="jpg_png"><![CDATA[恢复 JPG、PNG、RAW、HEIC\n以及已删除的缩略图。]]></string>
+    <string name="photos_scan">扫描照片</string>
+</resources>

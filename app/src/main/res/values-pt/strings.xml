@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Recupere as suas fotos perdidas com facilidade.</string>
+    <string name="onboarding_title_1">Recuperar fotos eliminadas</string>
+    <string name="onboarding_desc_1">Analise e restaure facilmente imagens eliminadas acidentalmente com qualidade original nítida e sem perdas.</string>
+    <string name="onboarding_title_2">Restaurar vídeos perdidos</string>
+    <string name="onboarding_desc_2">Recupere vídeos rapidamente sem perda de qualidade.</string>
+    <string name="onboarding_title_3">Recuperação profunda de ficheiros</string>
+    <string name="onboarding_desc_3">Analise e restaure todos os documentos, PDFs, folhas de cálculo e ficheiros comprimidos eliminados sem perda de dados.</string>
+    <string name="next">Seguinte</string>
+    <string name="permission_request_title">Acesso ao armazenamento necessário</string>
+    <string name="permission_request_desc">Para analisar setores não alocados e reconstruir fotos,\nvídeos e ficheiros multimédia perdidos, este utilitário requer\nacesso de leitura direto à memória do seu dispositivo.</string>
+    <string name="request_btn">Conceder permissão de armazenamento</string>
+    <string name="device_space">ESPAÇO DO DISPOSITIVO</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Fotos</string>
+    <string name="videos">Vídeos</string>
+    <string name="others">Outros</string>
+    <string name="files">Ficheiros</string>
+    <string name="videos_scan">Analisar vídeos</string>
+    <string name="videos_recovery">Recuperação de vídeo</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Documentos</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Analisar ficheiros</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">SELECIONAR IDIOMA</string>
+    <string name="save">Guardar</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Estados Unidos</string>
+    <string name="vietnam">Vietname</string>
+    <string name="france">França</string>
+    <string name="germany">Alemanha</string>
+    <string name="spain">Espanha</string>
+    <string name="italy">Itália</string>
+    <string name="portugal">Portugal</string>
+    <string name="russia">Rússia</string>
+    <string name="japan">Japão</string>
+    <string name="south_korea">Coreia do Sul</string>
+    <string name="china">China</string>
+    <string name="india">Índia</string>
+    <string name="thailand">Tailândia</string>
+    <string name="indonesia">Indonésia</string>
+    <string name="turkey">Turquia</string>
+    <string name="saudi_arabia">Arábia Saudita</string>
+    <string name="croatia">Croácia</string>
+
+    <!-- Language Names -->
+    <string name="english">Inglês</string>
+    <string name="vietnamese">Vietnamita</string>
+    <string name="french">Francês</string>
+    <string name="german">Alemão</string>
+    <string name="spanish">Espanhol</string>
+    <string name="italian">Italiano</string>
+    <string name="portuguese">Português</string>
+    <string name="russian">Russo</string>
+    <string name="japanese">Japonês</string>
+    <string name="korean">Coreano</string>
+    <string name="chinese">Chinês</string>
+    <string name="hindi">Hindi</string>
+    <string name="thai">Tailandês</string>
+    <string name="indonesian">Indonésio</string>
+    <string name="turkish">Turco</string>
+    <string name="arabic">Árabe</string>
+    <string name="croatian">Croata</string>
+    <string name="settings">Definições</string>
+    <string name="setting_title">Definições</string>
+    <string name="general">Geral</string>
+    <string name="document">Documento</string>
+    <string name="term_of_service">Termos de Serviço</string>
+    <string name="policy">Política de Privacidade</string>
+    <string name="rate">Avaliar aplicação</string>
+    <string name="share_app">Partilhar aplicação</string>
+    <string name="scan">Analisar</string>
+    <string name="scan_now">Analisar agora</string>
+    <string name="scanning">A analisar</string>
+    <string name="result_scan_title">Resultado</string>
+    <string name="photos_recovery">Recuperação de fotos</string>
+    <string name="jpg_png"><![CDATA[Recupere JPG, PNG,\nRAW, HEIC e miniaturas\neliminadas.]]></string>
+    <string name="photos_scan">Analisar fotos</string>
+</resources>

@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Photo Recovery</string>
+    <string name="splash_desc">Khôi phục ảnh đã mất của bạn một cách dễ dàng.</string>
+    <string name="onboarding_title_1">Khôi phục ảnh đã xóa</string>
+    <string name="onboarding_desc_1">Dễ dàng quét và khôi phục hình ảnh vô tình bị xóa với chất lượng gốc rõ nét, không giảm chất lượng.</string>
+    <string name="onboarding_title_2">Khôi phục video đã mất</string>
+    <string name="onboarding_desc_2">Nhanh chóng khôi phục video mà không bị giảm chất lượng.</string>
+    <string name="onboarding_title_3">Khôi phục tệp chuyên sâu</string>
+    <string name="onboarding_desc_3">Quét và khôi phục tất cả tài liệu, PDF, bảng tính và tệp nén đã xóa mà không làm mất dữ liệu.</string>
+    <string name="next">Tiếp tục</string>
+    <string name="permission_request_title">Yêu cầu quyền truy cập bộ nhớ</string>
+    <string name="permission_request_desc">Để quét các phân vùng và tái tạo lại\nảnh, video cùng phương tiện bị mất, tiện ích này cần\nquyền truy cập trực tiếp vào bộ nhớ thiết bị của bạn.</string>
+    <string name="request_btn">Cấp quyền bộ nhớ</string>
+    <string name="device_space">DUNG LƯỢNG BỘ NHỚ</string>
+    <string name="device_space_value">%1$s GB/%2$s GB</string>
+    <string name="item_space_value">%1$s GB</string>
+    <string name="photos">Hình ảnh</string>
+    <string name="videos">Video</string>
+    <string name="others">Khác</string>
+    <string name="files">Tệp tin</string>
+    <string name="videos_scan">Quét video</string>
+    <string name="videos_recovery">Khôi phục video</string>
+    <string name="mp4_mov">MP4,MOV</string>
+    <string name="files_recovery">Tài liệu</string>
+    <string name="pdf_docx_xls">PDF,DOCX,XLS</string>
+    <string name="files_scan">Quét tệp</string>
+
+    <!-- UI Strings -->
+    <string name="select_language">CHỌN NGÔN NGỮ</string>
+    <string name="save">Lưu</string>
+
+    <!-- Country Names -->
+    <string name="united_states">Hoa Kỳ</string>
+    <string name="vietnam">Việt Nam</string>
+    <string name="france">Pháp</string>
+    <string name="germany">Đức</string>
+    <string name="spain">Tây Ban Nha</string>
+    <string name="italy">Ý</string>
+    <string name="portugal">Bồ Đào Nha</string>
+    <string name="russia">Nga</string>
+    <string name="japan">Nhật Bản</string>
+    <string name="south_korea">Hàn Quốc</string>
+    <string name="china">Trung Quốc</string>
+    <string name="india">Ấn Độ</string>
+    <string name="thailand">Thái Lan</string>
+    <string name="indonesia">Indonesia</string>
+    <string name="turkey">Thổ Nhĩ Kỳ</string>
+    <string name="saudi_arabia">Ả Rập Xê Út</string>
+    <string name="croatia">Croatia</string>
+
+    <!-- Language Names -->
+    <string name="english">Tiếng Anh</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="french">Tiếng Pháp</string>
+    <string name="german">Tiếng Đức</string>
+    <string name="spanish">Tiếng Tây Ban Nha</string>
+    <string name="italian">Tiếng Ý</string>
+    <string name="portuguese">Tiếng Bồ Đào Nha</string>
+    <string name="russian">Tiếng Nga</string>
+    <string name="japanese">Tiếng Nhật</string>
+    <string name="korean">Tiếng Hàn</string>
+    <string name="chinese">Tiếng Trung</string>
+    <string name="hindi">Tiếng Hindi</string>
+    <string name="thai">Tiếng Thái</string>
+    <string name="indonesian">Tiếng Indonesia</string>
+    <string name="turkish">Tiếng Thổ Nhĩ Kỳ</string>
+    <string name="arabic">Tiếng Ả Rập</string>
+    <string name="croatian">Tiếng Croatia</string>
+    <string name="settings">Cài đặt</string>
+    <string name="setting_title">Cài đặt</string>
+    <string name="general">Chung</string>
+    <string name="document">Tài liệu</string>
+    <string name="term_of_service">Điều khoản dịch vụ</string>
+    <string name="policy">Chính sách quyền riêng tư</string>
+    <string name="rate">Đánh giá ứng dụng</string>
+    <string name="share_app">Chia sẻ ứng dụng</string>
+    <string name="scan">Quét</string>
+    <string name="scan_now">Quét ngay</string>
+    <string name="scanning">Đang quét</string>
+    <string name="result_scan_title">Kết quả</string>
+    <string name="photos_recovery">Khôi phục ảnh</string>
+    <string name="jpg_png"><![CDATA[Khôi phục JPG, PNG,\nRAW, HEIC & ảnh thu nhỏ\nđã xóa.]]></string>
+    <string name="photos_scan">Quét ảnh</string>
+</resources>
